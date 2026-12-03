@@ -50,9 +50,7 @@ def test_default_config_and_env_overrides(monkeypatch: pytest.MonkeyPatch) -> No
     cfg = Config()
     assert cfg.api_url == DEFAULT_API_URL
     assert cfg.api_key == DEFAULT_API_KEY
-    assert cfg.masked_api_key().startswith("rite")
-    assert cfg.masked_api_key().endswith("fce7")
-    assert DEFAULT_API_KEY not in cfg.masked_api_key()
+    assert cfg.masked_api_key() == "<unset>"
 
     monkeypatch.setenv("APIMUSICBOT_API_URL", "https://api.riteshyt.in/")
     monkeypatch.setenv("APIMUSICBOT_API_KEY", "custom_secret_key_999")

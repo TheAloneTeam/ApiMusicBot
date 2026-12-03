@@ -41,7 +41,13 @@ classifiers = [
 ]
 dependencies = [
   "httpx>=0.27.0,<1.0.0",
+  "spotipy>=2.23.0",
+  "beautifulsoup4>=4.12.0",
+  "yt-dlp>=2024.1.0",
 ]
+
+[project.scripts]
+apimusicbot = "apimusicbot.cli:main"
 
 [project.optional-dependencies]
 spotify = [
@@ -85,7 +91,7 @@ package-dir = { "" = "src" }
 where = ["src"]
 
 [tool.setuptools.package-data]
-apimusicbot = ["py.typed"]
+apimusicbot = ["py.typed", "web/*.html"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
