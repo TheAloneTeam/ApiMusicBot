@@ -1,0 +1,11 @@
+{
+  "name": "apimusicbot",
+  "version": "0.1.0",
+  "description": "JavaScript/TypeScript SDK for APIMusicBot",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}

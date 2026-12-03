@@ -60,6 +60,9 @@ nav:
       - Configuration: configuration.md
       - Error Handling: error-handling.md
       - Code Examples: code-examples.md
+  - SDKs:
+      - Language SDKs: sdks.md
+      - Compatibility Matrix: compatibility.md
   - Guides & Project:
       - Troubleshooting: troubleshooting.md
       - Architecture: architecture.md
