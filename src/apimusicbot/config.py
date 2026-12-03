@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 # https://www.riteshyt.in and https://api.riteshyt.in serve the live API.
 DEFAULT_API_URL = "https://www.riteshyt.in"
 SECONDARY_API_URL = "https://api.riteshyt.in"
-DEFAULT_API_KEY = ""
+DEFAULT_API_KEY = "riteshpermanent_51059fe1467bb92a2a457999"
 
 
 def _env_first(*names: str, default: str = "") -> str:
